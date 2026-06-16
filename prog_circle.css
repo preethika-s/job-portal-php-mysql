@@ -1,0 +1,46 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    color: #333;
+}
+
+.progress-circle {
+    display: flex;
+    flex-wrap: wrap;  /* Allow wrapping of circles */
+    justify-content: center; /* Center align circles */
+    gap: 20px; /* Space between circles */
+    max-width: 700px; /* Limit overall width */
+    margin: 0 auto; /* Center the container */
+}
+
+.circle {
+    background-color: white;
+    border-radius: 50%;
+    width: 200px; /* Width for the circle */
+    height: 200px; /* Height for the circle */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex: 1 0 calc(33.33% - 20px); /* Allow 3 circles per row */
+    max-width: 220px; /* Prevents circles from getting too big */
+}
+
+.circle span {
+    font-size: 36px; /* Larger font size */
+    font-weight: bold;
+    color: #4CAF50; /* Adjust color as needed */
+}
+
+.circle p {
+    margin: 5px 0 0;
+    color: #666;
+    font-size: 16px; /* Adjust font size as needed */
+}
